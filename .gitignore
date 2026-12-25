@@ -1,0 +1,10 @@
+# Godot 4 generated data
+.godot/
+*.translation
+# Build output (not committed; rebuild with the export commands in AGENTS.md)
+build/
+# Local tools / logs
+*.log
+/tmp/
+# Local QA screenshots
+qa/
