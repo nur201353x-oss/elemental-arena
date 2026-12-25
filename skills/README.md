@@ -7,7 +7,7 @@ them (exports exclude `skills/*`). Each folder is a copy of a public skill repos
 |---|---|---|
 | `laurentvv-godot-skill-quality/` | github.com/laurentvv/godot-skill-quality | godot-render-performance, godot-lighting-environment, godot-ai-code-perf, godot-lights-camera-post |
 | `EL4CTEO-godot-skills/` | github.com/EL4CTEO/godot-skills | godot-3d, godot-game-feel, godot-animation, godot-performance, godot-shaders-vfx |
-| `cnqdztp-godot-skills/` | github.com/cnqdztp/godot-skills | godot-automatic-qa, godot-android-export, godot-android-export |
+| `cnqdztp-godot-skills/` | github.com/cnqdztp/godot-skills | godot-automatic-qa, godot-android-export, godot-mobile-web |
 | `jnbno1163-LG-token-saver/` | github.com/jnbno1163/LG-token-saver | token-saving workflow tips |
 
 Read a skill's `SKILL.md` before using it. `AGENTS.md` in the project root records which rules from
