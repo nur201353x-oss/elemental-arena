@@ -12,7 +12,7 @@ Read this file first in every session. It has the engine facts, commands and rul
   at runtime: meshes, materials, lights, enemies, boss and the HUD are created by scripts.
   There are no imported art, model, texture or sound files.
 - Input actions (`move_up/down/left/right`, `attack`, `dodge`, `skill`, `burst`, `sprint`, `pause`,
-  `restart`, `fps_toggle`, `quality_toggle`) are registered at runtime by `scripts/input_setup.gd`.
+  `restart`, `toggle_fps`, `toggle_quality`) are registered at runtime by `scripts/input_setup.gd`.
   Do not add an `[input]` section to `project.godot`.
 - Display: 1280x720 base, stretch `canvas_items` / `expand`, landscape (handheld orientation 0),
   touch emulation from mouse OFF. Touch and mouse both work on the HUD buttons and the left stick.
