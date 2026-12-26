@@ -1,17 +1,27 @@
 ; Engine configuration file.
-; Elemental Arena - Godot 4.8, GLES3 Compatibility renderer.
+; Aeloria: Fourfold Tides - Godot 4.8, GLES3 Compatibility renderer, Jolt physics.
+; Book 2 part 14 settings. Keep this file in sync with AGENTS.md.
 
 config_version=5
 
 [application]
 
-config/name="Elemental Arena"
-config/description="A small 3D elemental action game for phones. One hero, one arena, waves and a boss."
+config/name="Aeloria: Fourfold Tides"
+config/description="Open world elemental action game for Android. One hero, Aelin the Fourfold, four elements, four Wardens."
+config/version="0.1.0"
 run/main_scene="res://scenes/main.tscn"
 config/features=PackedStringArray("4.8", "GL Compatibility")
-boot_splash/bg_color=Color(0.06, 0.07, 0.13, 1)
+boot_splash/bg_color=Color(0.055, 0.075, 0.16, 1)
 boot_splash/show_image=false
 config/icon=""
+
+[autoload]
+
+Log="*res://scripts/core/log.gd"
+Save="*res://scripts/core/save.gd"
+Settings="*res://scripts/core/settings.gd"
+GameState="*res://scripts/core/game_state.gd"
+DebugTools="*res://scripts/core/debug_tools.gd"
 
 [display]
 
@@ -27,19 +37,32 @@ window/vsync/vsync_mode=1
 pointing/emulate_mouse_from_touch=false
 pointing/emulate_touch_from_mouse=false
 
+[layer_names]
+
+3d_physics/layer_1="world"
+3d_physics/layer_2="hero"
+3d_physics/layer_3="enemy"
+3d_physics/layer_4="hitbox"
+3d_physics/layer_5="pickup"
+3d_physics/layer_6="trigger"
+3d_physics/layer_7="projectile"
+
 [physics]
 
 common/physics_ticks_per_second=60
-3d/physics_engine="GodotPhysics3D"
+3d/physics_engine="Jolt Physics"
+3d/default_gravity=24.0
 
 [rendering]
 
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
 textures/vram_compression/import_etc2_astc=true
+scaling_3d/scale=1.0
 anti_aliasing/quality/msaa_3d=0
+anti_aliasing/quality/use_taa=false
 anti_aliasing/quality/screen_space_aa=0
 lights_and_shadows/directional_shadow/size=2048
 lights_and_shadows/directional_shadow/soft_shadow_filter_quality=1
-environment/defaults/default_clear_color=Color(0.06, 0.07, 0.13, 1)
+environment/defaults/default_clear_color=Color(0.31, 0.66, 1, 1)
 environment/defaults/default_environment=""
