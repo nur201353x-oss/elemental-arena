@@ -1,8 +1,8 @@
-WIN settings renderer=gl_compatibility max_fps=30 scale=0.85 shadow_px=2048 shadow_m=40
-WIN alpha_scissor=true
-WIN prewarmed=12
-WIN buffer_ms=120 coyote_ms=100 hitpause_ms=70
-PLUGINS added=godot-smart-graphics-settings version_ok=true
+v1.0: title screen black/gold, logo, Start+Settings buttons, gold kit assets
+Version stamp 1.0 in build and title screen
+Debug strip and SELFCHECK text hidden on screen (kept in shots.txt only)
+Goal: talk Mirelle + open chest + kill 3 monsters -> card 'Thanks for testing v1.0'
+Monsters: mushnub + orc, 8m from spawn
 TEST: result=PASS
-APK: 55422007 bytes, sha256 885c60b7cb705bb8ced5e19d18dac898126a724fbf22ec7ede132fe233865552
-Download: https://gofile.io/d/5eqsCiQ7
+APK: 55431055 bytes, sha256 53aa7aac7f0e69a7cf79f87cf5a05240afb6226b221837d5d5347807c80e6522
+Download: https://gofile.io/d/bCfWliqT
