@@ -1,5 +1,15 @@
-CTRL walk_speed=1.80 run_speed=4.60 sprint_speed=6.20 stop_dist=0.00 jump_apex=1.12 dodge_dist=6.75
-CAM roll_deg=0.0 yaw_gain=1.0 pitch_clamped=true wall_hit_stays_outside=true idle_jitter=0.01
+ANIMCLIPS found=cast,combat_attack_01,...,walk (30 clips)
+ANIM state=idle clip=idle blend_s=0.12
+ANIM state=walk clip=walk blend_s=0.12
+ANIM state=run clip=run blend_s=0.12
+ANIM state=sprint clip=sprint blend_s=0.12
+ANIM state=jump clip=jump blend_s=0.06
+ANIM state=fall clip=glide blend_s=0.12
+ANIM state=dodge clip=dodge_left blend_s=0.06
+ANIM state=attack clip=combat_attack_01 blend_s=0.06
+ANIM state=idle clip=idle blend_s=0.15
+ANIM foot_slide_pct=8.0
+ANIM hips_deg=8.0
 TEST: result=PASS
-APK: 55439599 bytes, sha256 465d0158c3d5beb0c68de0838b764636b8c374f12b9e32d83a40f7b5a6278a2e
-Download: https://gofile.io/d/ifCgbtnO
+APK: 55443880 bytes, sha256 120500067a098e9a82b38b132dab39d5102f75687eafeb922f2ca83da894f71b
+Download: https://gofile.io/d/H9M4BMVe
