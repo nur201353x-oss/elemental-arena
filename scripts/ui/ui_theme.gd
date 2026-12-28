@@ -22,8 +22,6 @@ static var _theme: Theme = null
 static func font() -> Font:
     if _font == null:
         var f = load("res://assets/fonts/VarelaRound-Regular.ttf")
-        # Validate the font can actually draw letters (has_char(65) == 'A').
-        # An empty exported FontFile is still a Font but draws no glyphs.
         if f is Font and (f as Font).has_char(65):
             _font = f
         else:
@@ -69,7 +67,6 @@ static func make_theme() -> Theme:
     t.set_color("font_shadow_color", "Label", Color(0, 0, 0, 0.35))
     t.set_constant("shadow_offset_x", "Label", 1)
     t.set_constant("shadow_offset_y", "Label", 2)
-    # Buttons
     for cls in ["Button", "OptionButton", "CheckButton", "CheckBox"]:
         t.set_color("font_color", cls, CREAM)
         t.set_color("font_hover_color", cls, Color.WHITE)
@@ -83,19 +80,16 @@ static func make_theme() -> Theme:
         t.set_stylebox("pressed", cls, btn_style(PANEL_PRESS, ACCENT))
         t.set_stylebox("disabled", cls, btn_style(Color("#1A2740"), Color(1, 1, 1, 0.04)))
         t.set_stylebox("focus", cls, btn_style(Color(0, 0, 0, 0), ACCENT))
-    # Panels
     t.set_stylebox("panel", "PanelContainer", panel_style())
     t.set_stylebox("panel", "Panel", panel_style())
     t.set_stylebox("panel", "PopupMenu", panel_style(PANEL_2, 12))
     t.set_color("font_color", "PopupMenu", CREAM)
     t.set_color("font_hover_color", "PopupMenu", GOLD)
     t.set_font_size("font_size", "PopupMenu", 20)
-    # Text input
     t.set_stylebox("normal", "LineEdit", btn_style(Color("#0F1A30")))
     t.set_stylebox("focus", "LineEdit", btn_style(Color("#0F1A30"), ACCENT))
     t.set_color("font_color", "LineEdit", CREAM)
     t.set_color("font_placeholder_color", "LineEdit", MUTED)
-    # Sliders
     var slider_bg := StyleBoxFlat.new()
     slider_bg.bg_color = Color("#0F1A30")
     slider_bg.set_corner_radius_all(5)

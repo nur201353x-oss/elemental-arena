@@ -16,7 +16,6 @@ func _ready() -> void:
     set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
     mouse_filter = Control.MOUSE_FILTER_STOP
     theme = UiTheme.make_theme()
-    # soft dark gradient veil on the left so the title reads over the live world
     var grad := Gradient.new()
     grad.set_color(0, Color(0.04, 0.07, 0.15, 0.72))
     grad.set_color(1, Color(0.04, 0.07, 0.15, 0.0))
@@ -51,7 +50,6 @@ func _ready() -> void:
     box.offset_bottom = 40 + 560
     box.add_theme_constant_override("separation", 8)
     add_child(box)
-    # Twin-star logo as TextureRect (replaces old "Aeloria:" / "Fourfold Tides" text block)
     var logo := TextureRect.new()
     logo.name = "Logo"
     logo.texture = load("res://assets/twin_star_logo.png")
