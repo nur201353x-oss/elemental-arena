@@ -1,294 +1,414 @@
-ZXh0ZW5kcyBOb2RlCiMjIEFlbG9yaWE6IEZvdXJmb2xkIFRpZGVzIC0gbWFp
-biBjb250cm9sbGVyIChNMSkuCiMjIFRpdGxlIC0+IHBsYXkgZmxvdywgd29y
-bGQsIGhlcm8sIGNhbWVyYSwgY2h1bmsgc3RyZWFtaW5nLCBVSSBzY3JlZW5z
-LCBkZWJ1ZyBob29rcywgYXV0b3NhdmUuCgpjb25zdCBTUEFXTiA6PSBWZWN0
-b3IzKDMyLjAsIDAuMywgMzIuMCkKCnZhciB3b3JsZDogV29ybGQKdmFyIHN0
-cmVhbWVyOiBDaHVua1N0cmVhbWVyCnZhciBoZXJvOiBIZXJvCnZhciBjYW1l
-cmFfcmlnOiBDYW1lcmFSaWcKdmFyIHVpOiBVaVJvb3QKdmFyIHN0YXRlOiBT
-dHJpbmcgPSAidGl0bGUiICAgICAjIHRpdGxlLCBwbGF5aW5nLCBwYXVzZWQK
-dmFyIHN0YXJ0ZWQ6IGJvb2wgPSBmYWxzZQp2YXIgYXV0b3NhdmVfaW50ZXJ2
-YWw6IGZsb2F0ID0gNjAuMAp2YXIgc3RyZWFtX2RlYWRsaW5lX21zOiBmbG9h
-dCA9IDAuMAoKdmFyIF9leHBsb3JlX3Q6IGZsb2F0ID0gMC4wCnZhciBfYXV0
-b3NhdmVfdDogZmxvYXQgPSAwLjAKdmFyIF9wYXVzZWRfdHJlZTogYm9vbCA9
-IGZhbHNlCnZhciBfc3RhcndlbGw6IE5vZGUzRCA9IG51bGwKCgpmdW5jIF9y
-ZWFkeSgpIC0+IHZvaWQ6CiAgICBwcm9jZXNzX21vZGUgPSBOb2RlLlBST0NF
-U1NfTU9ERV9BTFdBWVMKICAgIElucHV0U2V0dXAuZW5zdXJlKCkKICAgIExv
-Zy5ib290KEdhbWVTdGF0ZS5WRVJTSU9OLCBHYW1lU3RhdGUuQ09NTUlULCBT
-ZXR0aW5ncy5xdWFsaXR5X2lkKCkpCiAgICBMb2cuaW5mbygiQk9PVCIsICJh
-Y3Rpb25zX29rPSVzIGRhdGFfY2hlY2tzPSVkIiAlIFtzdHIoSW5wdXRTZXR1
-cC5hbGxfYWN0aW9uc19yZWdpc3RlcmVkKCkpLCBHYW1lU3RhdGUudmVyaWZp
-ZWRfY2hlY2tzXSkKCiAgICB3b3JsZCA9IFdvcmxkLm5ldygpCiAgICB3b3Js
-ZC5uYW1lID0gIldvcmxkIgogICAgd29ybGQucHJvY2Vzc19tb2RlID0gTm9k
-ZS5QUk9DRVNTX01PREVfUEFVU0FCTEUKICAgIGFkZF9jaGlsZCh3b3JsZCkK
-CiAgICBoZXJvID0gSGVyby5uZXcoKQogICAgaGVyby5uYW1lID0gIkhlcm8i
-CiAgICBoZXJvLnByb2Nlc3NfbW9kZSA9IE5vZGUuUFJPQ0VTU19NT0RFX1BB
-VVNBQkxFCiAgICBhZGRfY2hpbGQoaGVybykKICAgIGhlcm8ucmVzcGF3bihT
-UEFXTikKCiAgICBjYW1lcmFfcmlnID0gQ2FtZXJhUmlnLm5ldygpCiAgICBj
-YW1lcmFfcmlnLm5hbWUgPSAiQ2FtZXJhUmlnIgogICAgY2FtZXJhX3JpZy5w
-cm9jZXNzX21vZGUgPSBOb2RlLlBST0NFU1NfTU9ERV9QQVVTQUJMRQogICAg
-YWRkX2NoaWxkKGNhbWVyYV9yaWcpCiAgICBjYW1lcmFfcmlnLmF0dGFjaCho
-ZXJvKQogICAgaGVyby5zZXRfY2FtZXJhKGNhbWVyYV9yaWcpCgogICAgc3Ry
-ZWFtZXIgPSBDaHVua1N0cmVhbWVyLm5ldygpCiAgICBzdHJlYW1lci5uYW1l
-ID0gIkNodW5rU3RyZWFtZXIiCiAgICBzdHJlYW1lci5oZXJvID0gaGVybwog
-ICAgc3RyZWFtZXIucHJvY2Vzc19tb2RlID0gTm9kZS5QUk9DRVNTX01PREVf
-UEFVU0FCTEUKICAgIGFkZF9jaGlsZChzdHJlYW1lcikKICAgIHN0cmVhbWVy
-LnVwZGF0ZV9zdHJlYW1pbmcoaGVyby5nbG9iYWxfcG9zaXRpb24sIHRydWUp
-CgogICAgX2J1aWxkX3N0YXJ3ZWxsKCkKCiAgICB1aSA9IFVpUm9vdC5uZXco
-KQogICAgdWkubmFtZSA9ICJVaSIKICAgIGFkZF9jaGlsZCh1aSkKICAgIHVp
-LnNldHVwKHNlbGYpCiAgICB1aS5odWQuaGVybyA9IGhlcm8KICAgIHVpLmh1
-ZC5jYW1lcmFfcmlnID0gY2FtZXJhX3JpZwogICAgdWkuZnVsbF9tYXAuaGVy
-byA9IGhlcm8KCiAgICBEZWJ1Z1Rvb2xzLmdhbWUgPSBzZWxmCiAgICBTZXR0
-aW5ncy5xdWFsaXR5X2NoYW5nZWQuY29ubmVjdChfb25fcXVhbGl0eV9jaGFu
-Z2VkKQogICAgU2V0dGluZ3MuY2hhbmdlZC5jb25uZWN0KF9vbl9zZXR0aW5n
-X2NoYW5nZWQpCiAgICBfYXBwbHlfcXVhbGl0eV9hbGwoKQogICAgX21hcmtf
-ZXhwbG9yZWQodHJ1ZSkKICAgIF9lbnRlcl90aXRsZSgpCgoKZnVuYyBfYnVp
-bGRfc3RhcndlbGwoKSAtPiB2b2lkOgogICAgIyBTdGFyd2VsbCBGb3VudGFp
-biwgdGhlIHRvd24gaHViIGxhbmRtYXJrIGF0IHdvcmxkICgwLCAwKS4gVG9v
-bi1zaGFkZWQsIHNoYXJlZCBtYXRlcmlhbHMuCiAgICBfc3RhcndlbGwgPSBO
-b2RlM0QubmV3KCkKICAgIF9zdGFyd2VsbC5uYW1lID0gIlN0YXJ3ZWxsRm91
-bnRhaW4iCiAgICBhZGRfY2hpbGQoX3N0YXJ3ZWxsKQogICAgdmFyIHN0b25l
-IDo9IEFydC50b29uKENvbG9yKCIjQzlDRURDIiksIDAuMCwgMC4wLCAwLjMp
-CiAgICB2YXIgd2F0ZXIgOj0gQXJ0LnRvb24oQ29sb3IoIiM1Q0M4RkYiKSwg
-MC4wLCAwLjAsIDAuNikKICAgIHZhciBnb2xkIDo9IEFydC50b29uKENvbG9y
-KCIjRkZFMDdBIiksIDAuMCwgMC4wLCAwLjUpCiAgICB2YXIgYmFzaW4gOj0g
-TWVzaEluc3RhbmNlM0QubmV3KCkKICAgIHZhciBibSA6PSBDeWxpbmRlck1l
-c2gubmV3KCkKICAgIGJtLnRvcF9yYWRpdXMgPSAyLjYKICAgIGJtLmJvdHRv
-bV9yYWRpdXMgPSAyLjkKICAgIGJtLmhlaWdodCA9IDAuNwogICAgYm0ucmFk
-aWFsX3NlZ21lbnRzID0gMTQKICAgIGJtLnJpbmdzID0gMQogICAgYmFzaW4u
-bWVzaCA9IGJtCiAgICBiYXNpbi5tYXRlcmlhbF9vdmVycmlkZSA9IHN0b25l
-CiAgICBiYXNpbi5wb3NpdGlvbiA9IFZlY3RvcjMoMCwgMC4zNSwgMCkKICAg
-IF9zdGFyd2VsbC5hZGRfY2hpbGQoYmFzaW4pCiAgICB2YXIgcG9vbCA6PSBN
-ZXNoSW5zdGFuY2UzRC5uZXcoKQogICAgdmFyIHBtIDo9IEN5bGluZGVyTWVz
-aC5uZXcoKQogICAgcG0udG9wX3JhZGl1cyA9IDIuMjUKICAgIHBtLmJvdHRv
-bV9yYWRpdXMgPSAyLjI1CiAgICBwbS5oZWlnaHQgPSAwLjEyCiAgICBwbS5y
-YWRpYWxfc2VnbWVudHMgPSAxNAogICAgcG0ucmluZ3MgPSAxCiAgICBwb29s
-Lm1lc2ggPSBwbQogICAgcG9vbC5tYXRlcmlhbF9vdmVycmlkZSA9IHdhdGVy
-CiAgICBwb29sLnBvc2l0aW9uID0gVmVjdG9yMygwLCAwLjcyLCAwKQogICAg
-X3N0YXJ3ZWxsLmFkZF9jaGlsZChwb29sKQogICAgdmFyIHBpbGxhciA6PSBN
-ZXNoSW5zdGFuY2UzRC5uZXcoKQogICAgdmFyIGNtIDo9IEN5bGluZGVyTWVz
-aC5uZXcoKQogICAgY20udG9wX3JhZGl1cyA9IDAuMjgKICAgIGNtLmJvdHRv
-bV9yYWRpdXMgPSAwLjUKICAgIGNtLmhlaWdodCA9IDIuNAogICAgY20ucmFk
-aWFsX3NlZ21lbnRzID0gOAogICAgY20ucmluZ3MgPSAxCiAgICBwaWxsYXIu
-bWVzaCA9IGNtCiAgICBwaWxsYXIubWF0ZXJpYWxfb3ZlcnJpZGUgPSBzdG9u
-ZQogICAgcGlsbGFyLnBvc2l0aW9uID0gVmVjdG9yMygwLCAxLjYsIDApCiAg
-ICBfc3RhcndlbGwuYWRkX2NoaWxkKHBpbGxhcikKICAgIHZhciBib3dsIDo9
-IE1lc2hJbnN0YW5jZTNELm5ldygpCiAgICB2YXIgYm0yIDo9IFNwaGVyZU1l
-c2gubmV3KCkKICAgIGJtMi5yYWRpdXMgPSAwLjc1CiAgICBibTIuaGVpZ2h0
-ID0gMC44NQogICAgYm0yLnJhZGlhbF9zZWdtZW50cyA9IDEwCiAgICBibTIu
-cmluZ3MgPSA1CiAgICBib3dsLm1lc2ggPSBibTIKICAgIGJvd2wubWF0ZXJp
-YWxfb3ZlcnJpZGUgPSBnb2xkCiAgICBib3dsLnBvc2l0aW9uID0gVmVjdG9y
-MygwLCAyLjk1LCAwKQogICAgX3N0YXJ3ZWxsLmFkZF9jaGlsZChib3dsKQog
-ICAgTG9nLmluZm8oIldPUkxEIiwgIlN0YXJ3ZWxsIEZvdW50YWluIGxhbmRt
-YXJrIHBsYWNlZCBhdCBTb2xtZXJlIGNlbnRyZSIpCgoKIyAtLS0tLS0tLS0t
-LS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0t
-LS0tLS0tLS0tLS0gZmxvdwoKZnVuYyBfZW50ZXJfdGl0bGUoKSAtPiB2b2lk
-OgogICAgc3RhdGUgPSAidGl0bGUiCiAgICBzdGFydGVkID0gZmFsc2UKICAg
-IGhlcm8uZW5hYmxlZCA9IGZhbHNlCiAgICBoZXJvLnJlc3Bhd24oU1BBV04p
-CiAgICBoZXJvLmZhY2luZ195YXcgPSAwLjAKICAgIGhlcm8ubW9kZWwucm90
-YXRpb24ueSA9IDAuMAogICAgY2FtZXJhX3JpZy5hdHRhY2goaGVybykKICAg
-IGNhbWVyYV9yaWcuc2V0X29yYml0KHRydWUpCiAgICBjYW1lcmFfcmlnLm9y
-Yml0X2NlbnRlciA9IGhlcm8uZ2xvYmFsX3Bvc2l0aW9uICsgVmVjdG9yMygw
-LCAxLjEsIDApCiAgICBjYW1lcmFfcmlnLm9yYml0X3JhZGl1cyA9IDguNQog
-ICAgY2FtZXJhX3JpZy5vcmJpdF9zaWRlX29mZnNldCA9IDMuMAogICAgZ2V0
-X3RyZWUoKS5wYXVzZWQgPSBmYWxzZQogICAgdWkuc2hvd190aXRsZSgpCgoK
-ZnVuYyBzdGFydF9uZXdfYWR2ZW50dXJlKCkgLT4gdm9pZDoKICAgIGdldF90
-cmVlKCkucGF1c2VkID0gZmFsc2UKICAgIEdhbWVTdGF0ZS5yZXNldCgpCiAg
-ICBHYW1lU3RhdGUuem9uZSA9ICJzb2xtZXJlIgogICAgX2JlZ2luX3BsYXko
-U1BBV04sIDE4MC4wKQogICAgR2FtZVN0YXRlLm1hcmtfc3RhcnRlZCgpCiAg
-ICBMb2cuaW5mbygiV09STEQiLCAibmV3IGFkdmVudHVyZSBzdGFydGVkIGlu
-IFNvbG1lcmUgYXQgJXMiICUgc3RyKFNQQVdOKSkKCgpmdW5jIGNvbnRpbnVl
-X2dhbWUoKSAtPiB2b2lkOgogICAgZ2V0X3RyZWUoKS5wYXVzZWQgPSBmYWxz
-ZQogICAgR2FtZVN0YXRlLnJlbG9hZCgpCiAgICB2YXIgcCA6PSBHYW1lU3Rh
-dGUucG9zCiAgICBwLnggPSBjbGFtcGYocC54LCAtNTAwLjAsIDUwMC4wKQog
-ICAgcC56ID0gY2xhbXBmKHAueiwgLTUwMC4wLCA1MDAuMCkKICAgIHAueSA9
-IDAuMwogICAgX2JlZ2luX3BsYXkocCwgMTgwLjApCiAgICBMb2cuaW5mbygi
-U0FWRSIsICJjb250aW51ZWQgZnJvbSAlcyBpbiAlcyIgJSBbc3RyKHApLCBH
-YW1lU3RhdGUuem9uZV0pCgoKZnVuYyBfYmVnaW5fcGxheShwb3M6IFZlY3Rv
-cjMsIHlhdzogZmxvYXQpIC0+IHZvaWQ6CiAgICBzdGF0ZSA9ICJwbGF5aW5n
-IgogICAgc3RhcnRlZCA9IHRydWUKICAgIGhlcm8uZW5hYmxlZCA9IHRydWUK
-ICAgIGhlcm8ucmVzcGF3bihwb3MpCiAgICBoZXJvLnRvdWNoX21vdmUgPSBW
-ZWN0b3IyLlpFUk8KICAgIGhlcm8udG91Y2hfc3ByaW50ID0gZmFsc2UKICAg
-Y2FtZXJhX3JpZy5hdHRhY2goaGVybykKICAgIGNhbWVyYV9yaWcuc2V0X29y
-Yml0KGZhbHNlKQogICAgY2FtZXJhX3JpZy50YXJnZXRfeWF3ID0geWF3CiAg
-ICBjYW1lcmFfcmlnLnRhcmdldF9waXRjaCA9IGNhbWVyYV9yaWcuREVGQVVM
-VFRfUElUQ0gKICAgIGNhbWVyYV9yaWcuc25hcCgpCiAgICBzdHJlYW1lci51
-cGRhdGVfc3RyZWFtaW5nKGhlcm8uZ2xvYmFsX3Bvc2l0aW9uLCB0cnVlKQog
-ICAgX21hcmtfZXhwbG9yZWQodHJ1ZSkKICAgIHVpLnNob3dfaHVkKCkKCgpm
-dW5jIHBhdXNlX2dhbWUoKSAtPiB2b2lkOgogICAgaWYgc3RhdGUgIT0gInBs
-YXlpbmciOgogICAgICAgIHJldHVybgogICAgc3RhdGUgPSAicGF1c2VkIgog
-ICAgZ2V0X3RyZWUoKS5wYXVzZWQgPSB0cnVlCiAgICB1aS5vcGVuX3BhdXNl
-KCkKICAgIExvZy5pbmZvKCJVSSIsICJnYW1lIHBhdXNlZCBhdCAlcyIgJSBz
-dHIoaGVyby5nbG9iYWxfcG9zaXRpb24pKQoKCmZ1bmMgcmVzdW1lX2dhbWUo
-KSAtPiB2b2lkOgogICAgaWYgc3RhdGUgIT0gInBhdXNlZCI6CiAgICAgICAg
-cmV0dXJuCiAgICBnZXRfdHJlZSgpLnBhdXNlZCA9IGZhbHNlCiAgICBzdGF0
-ZSA9ICJwbGF5aW5nIgogICAgdWkuc2hvd19odWQoKQogICAgTG9nLmluZm8o
-IlVJIiwgImdhbWUgcmVzdW1lZCIpCgoKZnVuYyByZXR1cm5fdG9fdGl0bGUo
-KSAtPiB2b2lkOgogICAgR2FtZVN0YXRlLnNhdmVfc3RhdGUoaGVyby5nbG9i
-YWxfcG9zaXRpb24pCiAgICBfZW50ZXJfdGl0bGUoKQoKCmZ1bmMgcXVpdF9n
-YW1lKCkgLT4gdm9pZDoKICAgIGlmIHN0YXJ0ZWQ6CiAgICAgICAgR2FtZVN0
-YXRlLnNhdmVfc3RhdGUoaGVyby5nbG9iYWxfcG9zaXRpb24pCiAgICBMb2cu
-aW5mbygiQk9PVCIsICJxdWl0IHJlcXVlc3RlZCIpCiAgICBnZXRfdHJlZSgp
-LnF1aXQoKQoKCmZ1bmMgc2F2ZV9nYW1lKCkgLT4gdm9pZDoKICAgIEdhbWVT
-dGF0ZS5zYXZlX3N0YXRlKGhlcm8uZ2xvYmFsX3Bvc2l0aW9uKQogICAgTG9n
-LmluZm8oIlNBVkUiLCAiZ2FtZSBzYXZlZCBhdCAlcyIgJSBzdHIoaGVyby5n
-bG9iYWxfcG9zaXRpb24pKQoKCmZ1bmMgbG9hZF9nYW1lKCkgLT4gdm9pZDoK
-ICAgIFNhdmUubG9hZF9maWxlKCkKICAgIEdhbWVTdGF0ZS5yZWxvYWQoKQog
-ICAgdmFyIHAgOj0gR2FtZVN0YXRlLnBvcwogICAgcC54ID0gY2xhbXBmKHAu
-eCwgLTUwMC4wLCA1MDAuMCkKICAgIHAueiA9IGNsYW1wZihwLnosIC01MDAu
-MCwgNTAwLjApCiAgICBwLnkgPSAwLjMKICAgIGlmIHN0YXRlICE9ICJwbGF5
-aW5nIjoKICAgICAgICBfYmVnaW5fcGxheShwLCAxODAuMCkKICAgIGVsc2U6
-CiAgICAgICAgaGVyby5yZXNwYXduKHApCiAgICAgICAgY2FtZXJhX3JpZy5z
-bmFwKCkKICAgICAgICBzdHJlYW1lci51cGRhdGVfc3RyZWFtaW5nKGhlcm8u
-Z2xvYmFsX3Bvc2l0aW9uLCB0cnVlKQogICAgTG9nLmluZm8oIlNBVkUiLCAi
-Z2FtZSBsb2FkZWQgYXQgJXMiICUgc3RyKHApKQoKCiMgLS0tLS0tLS0tLS0t
-LS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0t
-LS0tLS0tLS0tIGZyYW1lCgpmdW5jIF9wcm9jZXNzKGRlbHRhOiBmbG9hdCkg
-LT4gdm9pZDoKICAgIERlYnVnVG9vbHMucmVjb3JkX2ZyYW1lKGRlbHRhKQog
-ICAgaWYgc3RhdGUgPT0gInRpdGxlIjoKICAgICAgICBzdHJlYW1lci51cGRh
-dGVfc3RyZWFtaW5nKGhlcm8uZ2xvYmFsX3Bvc2l0aW9uKQogICAgICAgIHJl
-dHVybgogICAgaWYgc3RhdGUgPT0gInBhdXNlZCI6CiAgICAgICAgc3RyZWFt
-ZXIudXBkYXRlX3N0cmVhbWluZyhoZXJvLmdsb2JhbF9wb3NpdGlvbikKICAg
-ICAgICByZXR1cm4KICAgIEdhbWVTdGF0ZS5wbGF5X3RpbWUgKz0gZGVsdGEK
-ICAgIHN0cmVhbWVyLnVwZGF0ZV9zdHJlYW1pbmcoaGVyby5nbG9iYWxfcG9z
-aXRpb24pCiAgICBfZXhwbG9yZV90ICs9IGRlbHRhCiAgICBpZiBfZXhwbG9y
-ZV90ID49IDAuNToKICAgICAgICBfZXhwbG9yZV90ID0gMC4wCiAgICAgICAg
-X21hcmtfZXhwbG9yZWQoZmFsc2UpCiAgICBfYXV0b3NhdmVfdCArPSBkZWx0
-YQogICAgaWYgX2F1dG9zYXZlX3QgPj0gYXV0b3NhdmVfaW50ZXJ2YWw6CiAg
-ICAgICAgX2F1dG9zYXZlX3QgPSAwLjAKICAgICAgICBHYW1lU3RhdGUuc2F2
-ZV9zdGF0ZShoZXJvLmdsb2JhbF9wb3NpdGlvbikKICAgICAgICBMb2cuaW5m
-bygiU0FWRSIsICJhdXRvc2F2ZSIpCgoKZnVuYyBfbWFya19leHBsb3JlZChm
-b3JjZTogYm9vbCkgLT4gdm9pZDoKICAgIHZhciBjayA6PSBzdHJlYW1lci5j
-aHVua19hdChoZXJvLmdsb2JhbF9wb3NpdGlvbikKICAgIGZvciBkeiBpbiBy
-YW5nZSgtMiwgMyk6CiAgICAgICAgZm9yIGR4IGluIHJhbmdlKC0yLCAzKToK
-ICAgICAgICAgICAgdmFyIGsgOj0gVmVjdG9yMmkoY2sueCArIGR4LCBjay55
-ICsgZHopCiAgICAgICAgICAgIGlmIHN0cmVhbWVyLmluc2lkZV93b3JsZChr
-KSBhbmQgbm90IEdhbWVTdGF0ZS5leHBsb3JlZF9jaHVua3MuaGFzKGspOgog
-ICAgICAgICAgICAgICAgR2FtZVN0YXRlLmV4cGxvcmVkX2NodW5rc1trXSA9
-IHRydWUKICAgICAgICAgICAgICAgIGlmIGZvcmNlIGFuZCB1aSAhPSBudWxs
-IGFuZCB1aS5mdWxsX21hcCAhPSBudWxsOgogICAgICAgICAgICAgICAgICAg
-IHVpLmZ1bGxfbWFwLmNhbnZhcy5xdWV1ZV9yZWRyYXcoKQoKCmZ1bmMgX2lu
-cHV0KGV2ZW50OiBJbnB1dEV2ZW50KSAtPiB2b2lkOgogICAgaWYgZXZlbnQg
-aXMgSW5wdXRFdmVudEtleSBhbmQgZXZlbnQucHJlc3NlZCBhbmQgbm90IGV2
-ZW50LmVjaG86CiAgICAgICAgaWYgZXZlbnQuaXNfYWN0aW9uX3ByZXNzZWQo
-InBhdXNlIik6CiAgICAgICAgICAgIGlmIHVpLnNldHRpbmdzX21lbnUudmlz
-aWJsZToKICAgICAgICAgICAgICAgIHVpLnNldHRpbmdzX21lbnUuY2xvc2Vf
-bWVudSgpCiAgICAgICAgICAgIGVsaWYgdWkuZnVsbF9tYXAudmlzaWJsZToK
-ICAgICAgICAgICAgICAgIHVpLmZ1bGxfbWFwLmNsb3NlX21hcCgpCiAgICAg
-ICAgICAgIGVsaWYgdWkuaW5mb19wYW5lbC52aXNpYmxlOgogICAgICAgICAg
-ICAgICAgdWkuaW5mb19wYW5lbC5jbG9zZV9wYW5lbCgpCiAgICAgICAgICAg
-IGVsaWYgc3RhdGUgPT0gInBsYXlpbmciOgogICAgICAgICAgICAgICAgcGF1
-c2VfZ2FtZSgpCiAgICAgICAgICAgIGVsaWYgc3RhdGUgPT0gInBhdXNlZCI6
-CiAgICAgICAgICAgICAgICByZXN1bWVfZ2FtZSgpCiAgICAgICAgICAgIGdl
-dF92aWV3cG9ydCgpLnNldF9pbnB1dF9hc19oYW5kbGVkKCkKICAgICAgICBl
-bGlmIGV2ZW50LmlzX2FjdGlvbl9wcmVzc2VkKCJtYXAiKSBhbmQgc3RhdGUg
-PT0gInBsYXlpbmciOgogICAgICAgICAgICB1aS5vcGVuX21hcCgpCiAgICAg
-ICAgICAgIGdldF92aWV3cG9ydCgpLnNldF9pbnB1dF9hc19oYW5kbGVkKCkK
-ICAgICAgICBlbGlmIGV2ZW50LmlzX2FjdGlvbl9wcmVzc2VkKCJ0b2dnbGVf
-ZnBzIik6CiAgICAgICAgICAgIFNldHRpbmdzLnNldF92YWx1ZSgiZ3JhcGhp
-Y3MvZnBzX2NvdW50ZXIiLCBub3QgYm9vbChTZXR0aW5ncy5nZXRfdmFsdWUo
-ImdyYXBoaWNzL2Zwc19jb3VudGVyIikpKQogICAgICAgIGVsaWYgZXZlbnQu
-aXNfYWN0aW9uX3ByZXNzZWQoInRvZ2dsZV9xdWFsaXR5Iik6CiAgICAgICAg
-ICAgIFNldHRpbmdzLmN5Y2xlX3F1YWxpdHkoKQoKCmZ1bmMgX29uX3F1YWxp
-dHlfY2hhbmdlZCgpIC0+IHZvaWQ6CiAgICBfYXBwbHlfcXVhbGl0eV9hbGwo
-KQoKCmZ1bmMgX29uX3NldHRpbmdfY2hhbmdlZChrZXk6IFN0cmluZykgLT4g
-dm9pZDoKICAgIGlmIGtleSA9PSAiZ3JhcGhpY3MvYnJpZ2h0bmVzcyI6CiAg
-ICAgICAgd29ybGQuYXBwbHlfcXVhbGl0eSgpCiAgICBlbGlmIGtleSA9PSAi
-Z3JhcGhpY3MvcmVzb2x1dGlvbl9zY2FsZSI6CiAgICAgICAgU2V0dGluZ3Mu
-YXBwbHlfZW5naW5lKGdldF92aWV3cG9ydCgpKQoKCmZ1bmMgX2FwcGx5X3F1
-YWxpdHlfYWxsKCkgLT4gdm9pZDoKICAgIFNldHRpbmdzLmFwcGx5X2VuZ2lu
-ZShnZXRfdmlld3BvcnQoKSkKICAgIHdvcmxkLmFwcGx5X3F1YWxpdHkoKQog
-ICAgc3RyZWFtZXIuYXBwbHlfcXVhbGl0eSgpCgoKIyAtLS0tLS0tLS0tLS0t
-LS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0t
-LS0tLS0tLS0gaG9va3MgdXNlZCBieSBVSSwgSFVEIGFuZCBkZWJ1ZyB0b29s
-cwoKZnVuYyBvbl9jYW1lcmFfZHJhZyhyZWw6IFZlY3RvcjIpIC0+IHZvaWQ6
-CiAgICBpZiBjYW1lcmFfcmlnICE9IG51bGw6CiAgICAgICAgY2FtZXJhX3Jp
-Zy5hZGRfbG9vayhyZWwpCgoKZnVuYyBjdXJyZW50X3BhbGV0dGUoKSAtPiBE
-aWN0aW9uYXJ5OgogICAgcmV0dXJuIHdvcmxkLnBhbGV0dGUgaWYgd29ybGQg
-IT0gbnVsbCBlbHNlIFdvcmxkLlBBTEVUVEVTWyJ0b3duIl0KCgpmdW5jIHRl
-bGVwb3J0X2hlcm8ocDogVmVjdG9yMykgLT4gdm9pZDoKICAgIHZhciBrZWVw
-IDo9IHAKICAgIGtlZXAueCA9IGNsYW1wZihrZWVwLngsIC01MDguMCwgNTA4
-LjApCiAgICBrZWVwLnogPSBjbGFtcGYoa2VlcC56LCAtNTA4LjAsIDUwOC4w
-KQogICAgS2VlcC55ID0gMC4zCiAgICBoZXJvLnJlc3Bhd24oa2VlcCkKICAg
-IGlmIHN0YXRlID09ICJwbGF5aW5nIjoKICAgICAgICBjYW1lcmFfcmlnLnNu
-YXAoKQogICAgICAgIHN0cmVhbWVyLnVwZGF0ZV9zdHJlYW1pbmcoaGVyby5n
-bG9iYWxfcG9zaXRpb24sIHRydWUpCiAgICAgICAgX21hcmtfZXhwbG9yZWQo
-dHJ1ZSkKICAgIExvZy5pbmZvKCJERUJVRyIsICJoZXJvIHRlbGVwb3J0ZWQg
-dG8gJXMiICUgc3RyKGtlZXApKQoKCmZ1bmMgc2V0X2dvZCh2OiBib29sKSAt
-PiB2b2lkOgogICAgaGVyby5nb2RfbW9kZSA9IHYKICAgIGlmIHY6CiAgICAg
-ICAgR2FtZVN0YXRlLmhwID0gR2FtZVN0YXRlLk1BWF9IUAoKCmZ1bmMgc2V0
-X2ZseSh2OiBib29sKSAtPiB2b2lkOgogICAgaGVyby5mbHlfbW9kZSA9IHYK
-ICAgIGhlcm8udmVsb2NpdHkgPSBWZWN0b3IzLlpFUk8KICAgIGlmIG5vdCB2
-OgogICAgICAgIGhlcm8ucmVzcGF3bihWZWN0b3IzKGhlcm8uZ2xvYmFsX3Bv
-c2l0aW9uLngsIDAuMywgaGVyby5nbG9iYWxfcG9zaXRpb24ueikpCgoKZnVu
-YyBzZXRfZnJlZXplX2FpKF92OiBib29sKSAtPiB2b2lkOgogICAgcGFzcwoK
-CmZ1bmMgcmVmaWxsX3N0YW1pbmEoKSAtPiB2b2lkOgogICAgR2FtZVN0YXRl
-LnN0YW1pbmEgPSBHYW1lU3RhdGUuTUFYX1NUQU1JTkEKCgpmdW5jIGFwcGx5
-X3RpbWUoaG91cnM6IGZsb2F0KSAtPiB2b2lkOgogICAgd29ybGQuYXBwbHlf
-dGltZShob3VycykKCgpmdW5jIGFwcGx5X3dlYXRoZXIodyB3OiBTdHJpbmcp
-IC0+IHZvaWQ6CiAgICBMb2cuaW5mbygiV09STEQiLCAid2VhdGhlciBzZXQg
-dG8gJXMiICUgdykKCgpmdW5jIHNhdmVfc3RhdGVfbm93KCkgLT4gdm9pZDoK
-ICAgIHNhdmVfZ2FtZSgpCgoKZnVuYyBjaHVua19jb21tYW5kKGFyZzogU3Ry
-aW5nKSAtPiBTdHJpbmc6CiAgICBtYXRjaCBhcmc6CiAgICAgICAgImhlcmUi
-OgogICAgICAgICAgICB2YXIgayA6PSBzdHJlYW1lci5jaHVua19hdChoZXJv
-Lmdsb2JhbF9wb3NpdGlvbikKICAgICAgICAgICAgcmV0dXJuICJjaHVuayAl
-ZCwlZCBjZW50cmUgJXMgbG9hZGVkPSVzIiAlIFtrLngsIGsueSwgc3RyKHN0
-cmVhbWVyLmNodW5rX2NlbnRlcihrKSksIHN0cihzdHJlYW1lci5jaHVua3Mu
-aGFzKGspKV0KICAgICAgICAic3RhdHMiOgogICAgICAgICAgICB2YXIgcyA6
-PSBzdHJlYW1lci5zdGF0cygpCiAgICAgICAgICAgIHJldHVybiAibG9hZGVk
-PSVkIHF1ZXVlPSVkIGluX2ZsaWdodD0lZCB0aHJlYWRzPSVzIGJ1aWx0PSVk
-IHVubG9hZGVkPSVkIG1heF9idWlsZF9tcz0lLjJmIiAlIFtpbnQoc1sibG9h
-ZGVkIl0pLCBpbnQoc1sicXVldWUiXSksIGludChzWyJpbl9mbGlnaHQiXSks
-IHN0cihzWyJ0aHJlYWRzIl0pLCBpbnQoc1siYnVpbHRfdG90YWwiXSksIGlu
-dChzWyJ1bmxvYWRlZF90b3RhbCJdKSwgZmxvYXQoc1sibWF4X2J1aWxkX21z
-Il0pXQogICAgICAgICJyZWxvYWQiOgogICAgICAgICAgICB2YXIgbiA6PSBz
-dHJlYW1lci5yZWxvYWRfbmVhcihoZXJvLmdsb2JhbF9wb3NpdGlvbikKICAg
-ICAgICAgICAgcmV0dXJuICJyZWJ1aWx0ICVkIG5lYXJlc3QgY2h1bmtzIiAl
-IG4KICAgICAgICBfOgogICAgICAgICAgICByZXR1cm4gInVzYWdlOiBjaHVu
-ayA8aGVyZXxzdGF0c3xyZWxvYWQ+IgoKCmZ1bmMgc2V0X2RlYnVnX2RyYXco
-djogYm9vbCkgLT4gdm9pZDoKICAgIHN0cmVhbWVyLnNldF9kZWJ1Z19kcmF3
-KHYpCgoKZnVuYyBraWxsX2FsbF9lbmVtaWVzKCkgLT4gU3RyaW5nOgogICAg
-cmV0dXJuICJraWxsYWxsOiBubyBlbmVtaWVzIHlldCAoTTQpIgoKCmZ1bmMg
-dGVsZXBvcnRfaGVybyhwb3M6IFZlY3RvcjMsIHlhdzogZmxvYXQpIC0+IHZv
-aWQ6CiAgICB2YXIgc2FmZSA6PSBWZWN0b3IzKHBvcy54LCAwLjMsIHBvcy56
-KQogICAgc2FmZS54ID0gY2xhbXBmKHNhZmUueCwgLTUwMC4wLCA1MDAuMCkK
-ICAgIHNhZmUueiA9IGNsYW1wZihzYWZlLnosIC01MDAuMCwgNTAwLjApCiAg
-ICBpZiBzdGF0ZSA9PSAicGxheWluZyI6CiAgICAgICAgaGVyby5yZXNwYXdu
-KHNhZmUpCiAgICAgICAgY2FtZXJhX3JpZy5zbmFwKCkKICAgICAgICBzdHJl
-YW1lci51cGRhdGVfc3RyZWFtaW5nKGhlcm8uZ2xvYmFsX3Bvc2l0aW9uLCB0
-cnVlKQogICAgICAgIF9tYXJrX2V4cGxvcmVkKHRydWUpCiAgICBMb2cuaW5m
-bygiREVCVUciLCAidGVsZXBvcnQgaGVybyB0byAlcyIgJSBzdHIoc2FmZSkp
-CgoKZnVuYyBzZXRfZ29kKHY6IGJvb2wpIC0+IHZvaWQ6CiAgICBoZXJvLmdv
-ZF9tb2RlID0gdgogICAgaWYgdjoKICAgICAgICBHYW1lU3RhdGUuaHAgPSBH
-YW1lU3RhdGUuTUFYX0hQCgoKZnVuYyBzZXRfZmx5KHY6IGJvb2wpIC0+IHZv
-aWQ6CiAgICBoZXJvLmZseV9tb2RlID0gdgogICAgaGVyby52ZWxvY2l0eSA9
-IFZlY3RvcjMuWkVSTwogICAgaWYgbm90IHY6CiAgICAgICAgdGVsZXBvcnRf
-aGVybyhoZXJvLmdsb2JhbF9wb3NpdGlvbix2ZWMzKDAuMywgMC4zLCAwLjMp
-LCAtMS4wKQoKCmZ1bmMgc2V0X2ZyZWV6ZV9haShfdjogYm9vbCkgLT4gdm9p
-ZDoKICAgIHBhc3MKCgpmdW5jIHJlZmlsbF9zdGFtaW5hKCkgLT4gdm9pZDoK
-ICAgIEdhbWVTdGF0ZS5zdGFtaW5hID0gR2FtZVN0YXRlLk1BWF9TVEFNSU5B
-CgoKZnVuYyBhcHBseV90aW1lKGhvdXJzOiBmbG9hdCkgLT4gdm9pZDoKICAg
-d29ybGQuYXBwbHlfdGltZShob3VycykKCgpmdW5jIGFwcGx5X3dlYXRoZXI7
-KHc6IFN0cmluZykgLT4gdm9pZDoKICAgIExvZy5pbmZvKCJXT1JMRCIsICJ3
-ZWF0aGVyIHNldCB0byAlcyIgJSB3KQoKCmZ1bmMgc2F2ZV9zdGF0ZV9ub3co
-KSAtPiB2b2lkOgogICAgc2F2ZV9nYW1lKCkKCmZ1bmMgY2h1bmtfY29tbWFu
-ZChhcmc6IFN0cmluZykgLT4gU3RyaW5nOgogICAgbWF0Y2ggYXJnOgogICAg
-ICAgICJoZXJlIjoKICAgICAgICAgICAgdmFyIGsgOj0gc3RyZWFtZXIuY2h1
-bmtfYXQoaGVyby5nbG9iYWxfcG9zaXRpb24pCiAgICAgICAgICAgIHJldHVy
-biAiY2h1bmsgJWQsJWQgY2VudHJlICVzIGxvYWRlZD0lcyIgJSBbay54LCBr
-LnksIHN0cihzdHJlYW1lci5jaHVua19jZW50ZXIoaykpLCBzdHIoc3RyZWFt
-ZXIuY2h1bmtzLmhhcyhrKSkKICAgICAgICAic3RhdHMiOgogICAgICAgICAg
-ICB2YXIgcyA6PSBzdHJlYW1lci5zdGF0cygpCiAgICAgICAgICAgIHJldHVy
-biAibG9hZGVkPSVkIHF1ZXVlPSVkIGluX2ZsaWdodD0lZCB0aHJlYWRzPSVz
-IGJ1aWx0PSVkIHVubG9hZGVkPSVkIG1heF9idWlsZF9tcz0lLjJmIiAlIFtp
-bnQoc1sibG9hZGVkIl0pLCBpbnQoc1sicXVldWUiXSksIGludChzWyJpbl9m
-bGlnaHQiXSksIHN0cihzWyJ0aHJlYWRzIl0pLCBpbnQoc1siYnVpbHRfdG90
-YWwiXSksIGludChzWyJ1bmxvYWRlZF90b3RhbCJdKSwgZmxvYXQoc1sibWF4
-X2J1aWxkX21zIl0pXQogICAgICAgICJyZWxvYWQiOgogICAgICAgICAgICB2
-YXIgbiA6PSBzdHJlYW1lci5yZWxvYWRfbmVhcihoZXJvLmdsb2JhbF9wb3Np
-dGlvbikKICAgICAgICAgICAgcmV0dXJuICJyZWJ1aWx0ICVkIG5lYXJlc3Qg
-Y2h1bmtzIiAlIG4KICAgICAgICBfOgogICAgICAgICAgICByZXR1cm4gInVz
-YWdlOiBjaHVuayA8aGVyZXxzdGF0c3xyZWxvYWQ+IgoKCmZ1bmMgc2V0X2Rl
-YnVnX2RyYXcodjogYm9vbCkgLT4gdm9pZDoKICAgIHN0cmVhbWVyLnNldF9k
-ZWJ1Z19kcmF3KHYpCgoKZnVuYyBraWxsX2FsbF9lbmVtaWVzKCkgLT4gU3Ry
-aW5nOgogICAgcmV0dXJuICJraWxsYWxsOiBubyBlbmVtaWVzIHlldCAoTTQp
-Igo=
+extends Node
+## Aeloria: Fourfold Tides - main controller (M1).
+## Title -> play flow, world, hero, camera, chunk streaming, UI screens, debug hooks, autosave.
+
+const SPAWN := Vector3(32.0, 0.3, 32.0)
+
+var world: World
+var streamer: ChunkStreamer
+var hero: Hero
+var camera_rig: CameraRig
+var ui: UiRoot
+var state: String = "title"     # title, playing, paused
+var started: bool = false
+var autosave_interval: float = 60.0
+var stream_deadline_ms: float = 0.0
+
+var _explore_t: float = 0.0
+var _autosave_t: float = 0.0
+var _paused_tree: bool = false
+var _starwell: Node3D = null
+
+
+func _ready() -> void:
+    process_mode = Node.PROCESS_MODE_ALWAYS
+    InputSetup.ensure()
+    Log.boot(GameState.VERSION, GameState.COMMIT, Settings.quality_id())
+    Log.info("BOOT", "actions_ok=%s data_checks=%d" % [str(InputSetup.all_actions_registered()), GameState.verified_checks])
+
+    world = World.new()
+    world.name = "World"
+    world.process_mode = Node.PROCESS_MODE_PAUSABLE
+    add_child(world)
+
+    hero = Hero.new()
+    hero.name = "Hero"
+    hero.process_mode = Node.PROCESS_MODE_PAUSABLE
+    add_child(hero)
+    hero.respawn(SPAWN)
+
+    camera_rig = CameraRig.new()
+    camera_rig.name = "CameraRig"
+    camera_rig.process_mode = Node.PROCESS_MODE_PAUSABLE
+    add_child(camera_rig)
+    camera_rig.attach(hero)
+    hero.set_camera(camera_rig)
+
+    streamer = ChunkStreamer.new()
+    streamer.name = "ChunkStreamer"
+    streamer.hero = hero
+    streamer.process_mode = Node.PROCESS_MODE_PAUSABLE
+    add_child(streamer)
+    streamer.update_streaming(hero.global_position, true)
+
+    _build_starwell()
+
+    ui = UiRoot.new()
+    ui.name = "Ui"
+    add_child(ui)
+    ui.setup(self)
+    ui.hud.hero = hero
+    ui.hud.camera_rig = camera_rig
+    ui.full_map.hero = hero
+
+    DebugTools.game = self
+    Settings.quality_changed.connect(_on_quality_changed)
+    Settings.changed.connect(_on_setting_changed)
+    _apply_quality_all()
+    _mark_explored(true)
+    _enter_title()
+
+
+func _build_starwell() -> void:
+    # Starwell Fountain, the town hub landmark at world (0, 0). Toon-shaded, shared materials.
+    _starwell = Node3D.new()
+    _starwell.name = "StarwellFountain"
+    add_child(_starwell)
+    var stone := Art.toon(Color("#C9CEDC"), 0.0, 0.0, 0.3)
+    var water := Art.toon(Color("#5CC8FF"), 0.0, 0.0, 0.6)
+    var gold := Art.toon(Color("#FFE07A"), 0.0, 0.0, 0.5)
+    var basin := MeshInstance3D.new()
+    var bm := CylinderMesh.new()
+    bm.top_radius = 2.6
+    bm.bottom_radius = 2.9
+    bm.height = 0.7
+    bm.radial_segments = 14
+    bm.rings = 1
+    basin.mesh = bm
+    basin.material_override = stone
+    basin.position = Vector3(0, 0.35, 0)
+    _starwell.add_child(basin)
+    var pool := MeshInstance3D.new()
+    var pm := CylinderMesh.new()
+    pm.top_radius = 2.25
+    pm.bottom_radius = 2.25
+    pm.height = 0.12
+    pm.radial_segments = 14
+    pm.rings = 1
+    pool.mesh = pm
+    pool.material_override = water
+    pool.position = Vector3(0, 0.72, 0)
+    _starwell.add_child(pool)
+    var pillar := MeshInstance3D.new()
+    var cm := CylinderMesh.new()
+    cm.top_radius = 0.28
+    cm.bottom_radius = 0.5
+    cm.height = 2.4
+    cm.radial_segments = 8
+    cm.rings = 1
+    pillar.mesh = cm
+    pillar.material_override = stone
+    pillar.position = Vector3(0, 1.6, 0)
+    _starwell.add_child(pillar)
+    var bowl := MeshInstance3D.new()
+    var bm2 := SphereMesh.new()
+    bm2.radius = 0.75
+    bm2.height = 0.85
+    bm2.radial_segments = 10
+    bm2.rings = 5
+    bowl.mesh = bm2
+    bowl.material_override = gold
+    bowl.position = Vector3(0, 2.95, 0)
+    _starwell.add_child(bowl)
+    Log.info("WORLD", "Starwell Fountain landmark placed at Solmere centre")
+
+
+# ------------------------------------------------------------------ flow
+
+func _enter_title() -> void:
+    state = "title"
+    started = false
+    hero.enabled = false
+    hero.respawn(SPAWN)
+    hero.facing_yaw = 0.0
+    hero.model.rotation.y = 0.0
+    camera_rig.attach(hero)
+    camera_rig.set_orbit(true)
+    camera_rig.orbit_center = hero.global_position + Vector3(0, 1.1, 0)
+    camera_rig.orbit_radius = 8.5
+    camera_rig.orbit_side_offset = 3.0
+    get_tree().paused = false
+    ui.show_title()
+
+
+func start_new_adventure() -> void:
+    get_tree().paused = false
+    GameState.reset()
+    GameState.zone = "solmere"
+    _begin_play(SPAWN, 180.0)
+    GameState.mark_started()
+    Log.info("WORLD", "new adventure started in Solmere at %s" % str(SPAWN))
+
+
+func continue_game() -> void:
+    get_tree().paused = false
+    GameState.reload()
+    var p := GameState.pos
+    p.x = clampf(p.x, -500.0, 500.0)
+    p.z = clampf(p.z, -500.0, 500.0)
+    p.y = 0.3
+    _begin_play(p, 180.0)
+    Log.info("SAVE", "continued from %s in %s" % [str(p), GameState.zone])
+
+
+func _begin_play(pos: Vector3, yaw: float) -> void:
+    state = "playing"
+    started = true
+    hero.enabled = true
+    hero.respawn(pos)
+    hero.touch_move = Vector2.ZERO
+    hero.touch_sprint = false
+    camera_rig.attach(hero)
+    camera_rig.set_orbit(false)
+    camera_rig.target_yaw = yaw
+    camera_rig.target_pitch = camera_rig.DEFAULT_PITCH
+    camera_rig.snap()
+    streamer.update_streaming(hero.global_position, true)
+    _mark_explored(true)
+    ui.show_hud()
+
+
+func pause_game() -> void:
+    if state != "playing":
+        return
+    state = "paused"
+    get_tree().paused = true
+    ui.open_pause()
+    Log.info("UI", "game paused at %s" % str(hero.global_position))
+
+
+func resume_game() -> void:
+    if state != "paused":
+        return
+    get_tree().paused = false
+    state = "playing"
+    ui.show_hud()
+    Log.info("UI", "game resumed")
+
+
+func return_to_title() -> void:
+    GameState.save_state(hero.global_position)
+    _enter_title()
+
+
+func quit_game() -> void:
+    if started:
+        GameState.save_state(hero.global_position)
+    Log.info("BOOT", "quit requested")
+    get_tree().quit()
+
+
+func save_game() -> void:
+    GameState.save_state(hero.global_position)
+    Log.info("SAVE", "game saved at %s" % str(hero.global_position))
+
+
+func load_game() -> void:
+    Save.load_file()
+    GameState.reload()
+    var p := GameState.pos
+    p.x = clampf(p.x, -500.0, 500.0)
+    p.z = clampf(p.z, -500.0, 500.0)
+    p.y = 0.3
+    if state != "playing":
+        _begin_play(p, 180.0)
+    else:
+        hero.respawn(p)
+        camera_rig.snap()
+        streamer.update_streaming(hero.global_position, true)
+    Log.info("SAVE", "game loaded at %s" % str(p))
+
+
+# ------------------------------------------------------------------ frame
+
+func _process(delta: float) -> void:
+    DebugTools.record_frame(delta)
+    if state == "title":
+        streamer.update_streaming(hero.global_position)
+        return
+    if state == "paused":
+        streamer.update_streaming(hero.global_position)
+        return
+    GameState.play_time += delta
+    streamer.update_streaming(hero.global_position)
+    _explore_t += delta
+    if _explore_t >= 0.5:
+        _explore_t = 0.0
+        _mark_explored(false)
+    _autosave_t += delta
+    if _autosave_t >= autosave_interval:
+        _autosave_t = 0.0
+        GameState.save_state(hero.global_position)
+        Log.info("SAVE", "autosave")
+
+
+func _mark_explored(force: bool) -> void:
+    var ck := streamer.chunk_at(hero.global_position)
+    for dz in range(-2, 3):
+        for dx in range(-2, 3):
+            var k := Vector2i(ck.x + dx, ck.y + dz)
+            if streamer.inside_world(k) and not GameState.explored_chunks.has(k):
+                GameState.explored_chunks[k] = true
+                if force and ui != null and ui.full_map != null:
+                    ui.full_map.canvas.queue_redraw()
+
+
+func _input(event: InputEvent) -> void:
+    if event is InputEventKey and event.pressed and not event.echo:
+        if event.is_action_pressed("pause"):
+            if ui.settings_menu.visible:
+                ui.settings_menu.close_menu()
+            elif ui.full_map.visible:
+                ui.full_map.close_map()
+            elif ui.info_panel.visible:
+                ui.info_panel.close_panel()
+            elif state == "playing":
+                pause_game()
+            elif state == "paused":
+                resume_game()
+            get_viewport().set_input_as_handled()
+        elif event.is_action_pressed("map") and state == "playing":
+            ui.open_map()
+            get_viewport().set_input_as_handled()
+        elif event.is_action_pressed("toggle_fps"):
+            Settings.set_value("graphics/fps_counter", not bool(Settings.get_value("graphics/fps_counter")))
+        elif event.is_action_pressed("toggle_quality"):
+            Settings.cycle_quality()
+
+
+func _on_quality_changed() -> void:
+    _apply_quality_all()
+
+
+func _on_setting_changed(key: String) -> void:
+    if key == "graphics/shadows":
+        world.apply_quality()
+    elif key == "graphics/resolution_scale":
+        Settings.apply_engine(get_viewport())
+
+
+func _apply_quality_all() -> void:
+    Settings.apply_engine(get_viewport())
+    world.apply_quality()
+    streamer.apply_quality()
+
+
+# ------------------------------------------------------------------ hooks used by UI, HUD and debug tools
+
+func on_camera_drag(rel: Vector2) -> void:
+    if camera_rig != null:
+        camera_rig.add_look(rel)
+
+
+func current_palette() -> Dictionary:
+    return world.palette if world != null else World.PALETTES["town"]
+
+
+func teleport_hero(p: Vector3) -> void:
+    var keep := p
+    keep.x = clampf(keep.x, -508.0, 508.0)
+    keep.z = clampf(keep.z, -508.0, 508.0)
+    keep.y = 0.3
+    hero.respawn(keep)
+    if state == "playing":
+        camera_rig.snap()
+        streamer.update_streaming(hero.global_position, true)
+        _mark_explored(true)
+    Log.info("DEBUG", "hero teleported to %s" % str(keep))
+
+
+func set_god(v: bool) -> void:
+    hero.god_mode = v
+    if v:
+        GameState.hp = GameState.MAX_HP
+
+
+func set_fly(v: bool) -> void:
+    hero.fly_mode = v
+    hero.velocity = Vector3.ZERO
+    if not v:
+        hero.respawn(Vector3(hero.global_position.x, 0.3, hero.global_position.z))
+
+
+func set_freeze_ai(_v: bool) -> void:
+    pass
+
+
+func refill_stamina() -> void:
+    GameState.stamina = GameState.MAX_STAMINA
+
+
+func apply_time(hours: float) -> void:
+    world.apply_time(hours)
+
+
+func apply_weather(w: String) -> void:
+    Log.info("WORLD", "weather set to %s (zone weather arrives in M3)" % w)
+
+
+func save_state_now() -> void:
+    save_game()
+
+
+func chunk_command(arg: String) -> String:
+    match arg:
+        "here":
+            var k := streamer.chunk_at(hero.global_position)
+            return "chunk %d,%d centre %s loaded=%s" % [k.x, k.y, str(streamer.chunk_center(k)), str(streamer.chunks.has(k))]
+        "stats":
+            var s := streamer.stats()
+            return "loaded=%d queue=%d in_flight=%d threads=%s built=%d unloaded=%d max_build_ms=%.2f" % [int(s["loaded"]), int(s["queue"]), int(s["in_flight"]), str(s["threads"]), int(s["built_total"]), int(s["unloaded_total"]), float(s["max_build_ms"])]
+        "reload":
+            var n := streamer.reload_near(hero.global_position)
+            return "rebuilt %d nearest chunks" % n
+        _:
+            return "usage: chunk <here|stats|reload>"
+
+
+func set_debug_draw(v: bool) -> void:
+    streamer.set_debug_draw(v)
+
+
+func kill_all_enemies() -> String:
+    return "killall: no enemies yet (M4)"
+
+
+func debug_stats() -> Dictionary:
+    return {
+        "chunks": streamer.loaded_count(),
+        "queued": streamer.queued_count(),
+        "hero_pos": hero.global_position,
+        "hero_state": hero.get_state() + ("/fly" if hero.fly_mode else ""),
+        "enemies": 0,
+        "particles": 0,
+    }
+
+
+## Extra invariant checks for the world and the hero (Book 7.5).
+func check_invariants_extra() -> int:
+    var errs := 0
+    if hero != null and is_instance_valid(hero):
+        if hero.global_position.y < -3.0 and not DebugTools.nofall and not hero.fly_mode:
+            errs += 1
+            Log.error("DEBUG", "INVARIANT hero under the world at %s, respawning" % str(hero.global_position))
+            hero.respawn(hero.last_safe)
+        if absf(hero.global_position.x) > 600.0 or absf(hero.global_position.z) > 600.0:
+            errs += 1
+            Log.error("DEBUG", "INVARIANT hero outside world bounds at %s" % str(hero.global_position))
+            hero.respawn(hero.last_safe)
+    if streamer != null:
+        var missing := streamer.missing_collision_count()
+        if missing > 0:
+            errs += 1
+            Log.error("DEBUG", "INVARIANT %d loaded chunk(s) without collision shape" % missing)
+    return errs
