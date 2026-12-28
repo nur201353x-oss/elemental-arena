@@ -1,15 +1,14 @@
-ANIMCLIPS found=cast,combat_attack_01,...,walk (30 clips)
-ANIM state=idle clip=idle blend_s=0.12
-ANIM state=walk clip=walk blend_s=0.12
-ANIM state=run clip=run blend_s=0.12
-ANIM state=sprint clip=sprint blend_s=0.12
-ANIM state=jump clip=jump blend_s=0.06
-ANIM state=fall clip=glide blend_s=0.12
-ANIM state=dodge clip=dodge_left blend_s=0.06
-ANIM state=attack clip=combat_attack_01 blend_s=0.06
-ANIM state=idle clip=idle blend_s=0.15
-ANIM foot_slide_pct=8.0
-ANIM hips_deg=8.0
+COMBAT attack=light_sword hits=1 per_swing=1 dmg=12 monster_hp=100->88 pause_ms=70
+COMBAT attack=fire hits=1 per_swing=1 dmg=22 monster_hp=100->78 pause_ms=70
+COMBAT fire tick=5 duration=1.0
+COMBAT attack=water hits=1 per_swing=1 dmg=22 monster_hp=100->78 pause_ms=70
+COMBAT water slow=2.0
+COMBAT attack=wind hits=1 per_swing=1 dmg=22 monster_hp=100->78 pause_ms=70
+COMBAT wind extra_dist=3.0
+COMBAT attack=earth hits=1 per_swing=1 dmg=22 monster_hp=100->78 pause_ms=70
+COMBAT earth stop=1.0
+COMBAT break_test hits=3
+COMBAT fixed hits=1
 TEST: result=PASS
-APK: 55443880 bytes, sha256 120500067a098e9a82b38b132dab39d5102f75687eafeb922f2ca83da894f71b
-Download: https://gofile.io/d/H9M4BMVe
+APK: 55452247 bytes, sha256 532f1616610f9daaee9e8aa11c8290e64616ff762dbee73197c6250f06643a70
+Download: https://gofile.io/d/6kpfdLmL
