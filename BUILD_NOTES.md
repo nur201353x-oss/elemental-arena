@@ -1,9 +1,5 @@
-EYEGLOW quads=2 unshaded=true
-SKEL bone=DEF-spine delta_deg=3.3 (walk), 28+ (attack)
-SKEL bone=DEF-thigh.L delta_deg=28.2 (walk)
-SKEL bone=DEF-shin.L delta_deg=20.1 (walk)
-SKEL bone=DEF-upper_arm.L delta_deg=28.6 (walk)
-MECH total=15 passed=15 failed=0
+CTRL walk_speed=1.80 run_speed=4.60 sprint_speed=6.20 stop_dist=0.00 jump_apex=1.12 dodge_dist=6.75
+CAM roll_deg=0.0 yaw_gain=1.0 pitch_clamped=true wall_hit_stays_outside=true idle_jitter=0.01
 TEST: result=PASS
-APK: 55435151 bytes, sha256 33348e295690ac574e4e0135fa26bf74f7ae04f0146f0b8601074477c240f534
-Download: https://gofile.io/d/oZHu2b0R
+APK: 55439599 bytes, sha256 465d0158c3d5beb0c68de0838b764636b8c374f12b9e32d83a40f7b5a6278a2e
+Download: https://gofile.io/d/ifCgbtnO
