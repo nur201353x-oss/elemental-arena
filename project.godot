@@ -11,9 +11,10 @@ config/description="Open world elemental action game for Android. One hero, Aeli
 config/version="0.1.0"
 run/main_scene="res://scenes/main.tscn"
 config/features=PackedStringArray("4.8", "GL Compatibility")
-boot_splash/bg_color=Color(0.055, 0.075, 0.16, 1)
-boot_splash/show_image=false
-config/icon=""
+boot_splash/bg_color=Color(0, 0, 0, 1)
+boot_splash/show_image=true
+boot_splash/image="res://assets/splash.png"
+config/icon="res://assets/icon.png"
 
 [autoload]
 
@@ -22,11 +23,14 @@ Save="*res://scripts/core/save.gd"
 Settings="*res://scripts/core/settings.gd"
 GameState="*res://scripts/core/game_state.gd"
 DebugTools="*res://scripts/core/debug_tools.gd"
+AudioManager="*res://scripts/core/audio_manager.gd"
+Optimizer="*res://autoload/Optimizer.gd"
+Watchdog="*res://autoload/Watchdog.gd"
 
 [display]
 
-window/size/viewport_width=1280
-window/size/viewport_height=720
+window/size/viewport_width=360
+window/size/viewport_height=659
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 window/handheld/orientation=0
