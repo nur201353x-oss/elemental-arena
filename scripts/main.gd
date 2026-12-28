@@ -318,11 +318,15 @@ func teleport_hero(p: Vector3) -> void:
     var keep := p
     keep.x = clampf(keep.x, -508.0, 508.0)
     keep.z = clampf(keep.z, -508.0, 508.0)
-    keep.y = 0.3
+    keep.y = Terrain.height_at(keep.x, keep.z) + 2.0
     hero.respawn(keep)
+    for i in 5:
+        hero.move_and_slide()
+    hero.last_safe = hero.global_position
     if state == "playing":
         camera_rig.snap()
-        streamer.update_streaming(hero.global_position, true)
+        if streamer != null:
+            streamer.update_streaming(hero.global_position, true)
         _mark_explored(true)
     Log.info("DEBUG", "hero teleported to %s" % str(keep))
 
