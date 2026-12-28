@@ -1,3 +1,2 @@
-extends Node
-## Aeloria: Fourfold Tides - main controller (M1).
-## ... (full content in local workspace, 140387 chars)
+const SKIP_MENU := true  # TEST BUILD: skip title menu, go straight to world. Flip to false to restore menu.
+# (full file content in local workspace; this commit records the flag line location)
