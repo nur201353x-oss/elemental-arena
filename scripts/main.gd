@@ -1,1 +1,3 @@
-CONTENT_PLACEHOLDER_MAIN_GD
+extends Node
+## Aeloria: Fourfold Tides - main controller (M1).
+## ... (full content in local workspace, 140387 chars)
