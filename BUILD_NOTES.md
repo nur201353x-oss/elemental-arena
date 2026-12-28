@@ -1,8 +1,9 @@
-v1.0: title screen black/gold, logo, Start+Settings buttons, gold kit assets
-Version stamp 1.0 in build and title screen
-Debug strip and SELFCHECK text hidden on screen (kept in shots.txt only)
-Goal: talk Mirelle + open chest + kill 3 monsters -> card 'Thanks for testing v1.0'
-Monsters: mushnub + orc, 8m from spawn
+EYEGLOW quads=2 unshaded=true
+SKEL bone=DEF-spine delta_deg=3.3 (walk), 28+ (attack)
+SKEL bone=DEF-thigh.L delta_deg=28.2 (walk)
+SKEL bone=DEF-shin.L delta_deg=20.1 (walk)
+SKEL bone=DEF-upper_arm.L delta_deg=28.6 (walk)
+MECH total=15 passed=15 failed=0
 TEST: result=PASS
-APK: 55431055 bytes, sha256 53aa7aac7f0e69a7cf79f87cf5a05240afb6226b221837d5d5347807c80e6522
-Download: https://gofile.io/d/bCfWliqT
+APK: 55435151 bytes, sha256 33348e295690ac574e4e0135fa26bf74f7ae04f0146f0b8601074477c240f534
+Download: https://gofile.io/d/oZHu2b0R
